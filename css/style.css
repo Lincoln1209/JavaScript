@@ -1,0 +1,18 @@
+body{
+    background-image: url('/images/dice-2788986_1280.jpg');
+    text-align: center;
+}
+
+.firstUi{
+    color: white;
+}
+
+.secondUi{
+    display: none;
+    color: white;
+}
+
+.thirdUi{
+    display: none;
+    color: white;
+}
